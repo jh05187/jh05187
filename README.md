@@ -1,4 +1,3 @@
-Undergraduate Computer Science Student at University of Florida graduating in 2027.
 
 I do funny stuff with AI.
 
