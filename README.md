@@ -1,7 +1,7 @@
 
 I do funny stuff with AI.
 
-Interested in software engineering and IT support opportunities.
+Interested in systems programming, machine learning, reverse engineering, and building things for fun.
 
 Email:
 jhe3576@gmail.com
